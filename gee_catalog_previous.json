@@ -547,7 +547,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_GLOBAL_ANALYSISFORECAST_PHY_DAILY",
-        "end_date": "2026-12-10",
+        "end_date": "2026-12-12",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_PHY_DAILY",
         "provider": "Copernicus Marine Service",
@@ -573,7 +573,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_GLOBAL_SEA_SURFACE_NRT_DAILY_V2",
-        "end_date": "2026-11-25",
+        "end_date": "2026-11-27",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY_V2",
         "provider": "Copernicus",
@@ -599,7 +599,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_INSITU_MULTI_4KM_ARGO",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/INSITU_MULTI_4KM/ARGO",
         "provider": "Copernicus",
@@ -612,7 +612,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_INSITU_MULTI_4KM_DRIFTER",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/INSITU_MULTI_4KM/DRIFTER",
         "provider": "Copernicus",
@@ -625,7 +625,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_INSITU_MULTI_4KM_RADAR_RADIAL",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_RADIAL",
         "provider": "Copernicus",
@@ -638,7 +638,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_INSITU_MULTI_4KM_RADAR_TOTAL",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_TOTAL",
         "provider": "Copernicus",
@@ -651,7 +651,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_OPTICS_MULTI_4KM",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/OPTICS_MULTI_4KM",
         "provider": "Copernicus",
@@ -664,7 +664,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_PLANKTON_MULTI_4KM",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/PLANKTON_MULTI_4KM",
         "provider": "Copernicus",
@@ -677,7 +677,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_PLANKTON_OLCI_300M",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/PLANKTON_OLCI_300M",
         "provider": "Copernicus",
@@ -690,7 +690,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_PRIMARY_PRODUCTION_MULTI_4KM",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/PRIMARY_PRODUCTION_MULTI_4KM",
         "provider": "Copernicus",
@@ -703,7 +703,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_REFLECTANCE_MULTI_4KM",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/REFLECTANCE_MULTI_4KM",
         "provider": "Copernicus",
@@ -716,7 +716,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_REFLECTANCE_OLCI_300M",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/REFLECTANCE_OLCI_300M",
         "provider": "Copernicus",
@@ -729,7 +729,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_TRANSPARENCY_MULTI_4KM",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/TRANSPARENCY_MULTI_4KM",
         "provider": "Copernicus",
@@ -742,7 +742,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_OC_GLO_BGC_TRANSPARENCY_OLCI_4KM",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/OC_GLO_BGC/TRANSPARENCY_OLCI_4KM",
         "provider": "Copernicus",
@@ -768,7 +768,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_WAV_ANFC_0_083DEG_PT3H",
-        "end_date": "2026-12-10",
+        "end_date": "2026-12-11",
         "endyear": "2026",
         "id": "COPERNICUS/MARINE/WAV/ANFC_0_083DEG_PT3H",
         "provider": "Copernicus Marine Service Global Ocean Waves and Forecasts",
@@ -794,7 +794,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S1_GRD",
         "provider": "European Union/ESA/Copernicus",
@@ -807,7 +807,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_CLOUD_PROBABILITY",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S2_CLOUD_PROBABILITY",
         "provider": "European Union/ESA/Copernicus/SentinelHub",
@@ -820,7 +820,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_HARMONIZED",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S2_HARMONIZED",
         "provider": "European Union/ESA/Copernicus",
@@ -833,7 +833,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S2_SR_HARMONIZED",
         "provider": "European Union/ESA/Copernicus",
@@ -846,7 +846,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S3_OLCI",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S3/OLCI",
         "provider": "European Union/ESA/Copernicus",
@@ -859,7 +859,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_AER_AI",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_AER_AI",
         "provider": "European Union/ESA/Copernicus",
@@ -872,7 +872,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_AER_LH",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_AER_LH",
         "provider": "European Union/ESA/Copernicus",
@@ -885,7 +885,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_CLOUD",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_CLOUD",
         "provider": "European Union/ESA/Copernicus",
@@ -898,7 +898,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_CO",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_CO",
         "provider": "European Union/ESA/Copernicus",
@@ -911,7 +911,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_HCHO",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_HCHO",
         "provider": "European Union/ESA/Copernicus",
@@ -924,7 +924,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_NO2",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_NO2",
         "provider": "European Union/ESA/Copernicus",
@@ -937,7 +937,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_O3",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_O3",
         "provider": "European Union/ESA/Copernicus",
@@ -950,7 +950,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_SO2",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/NRTI/L3_SO2",
         "provider": "European Union/ESA/Copernicus",
@@ -963,7 +963,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_AER_AI",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_AER_AI",
         "provider": "European Union/ESA/Copernicus",
@@ -976,7 +976,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_AER_LH",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_AER_LH",
         "provider": "European Union/ESA/Copernicus",
@@ -989,7 +989,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_CH4",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_CH4",
         "provider": "European Union/ESA/Copernicus",
@@ -1002,7 +1002,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_CLOUD",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_CLOUD",
         "provider": "European Union/ESA/Copernicus",
@@ -1015,7 +1015,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_CO",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_CO",
         "provider": "European Union/ESA/Copernicus",
@@ -1028,7 +1028,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_HCHO",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_HCHO",
         "provider": "European Union/ESA/Copernicus",
@@ -1041,7 +1041,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_NO2",
-        "end_date": "2026-11-22",
+        "end_date": "2026-11-24",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_NO2",
         "provider": "European Union/ESA/Copernicus",
@@ -1054,7 +1054,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_O3",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_O3",
         "provider": "European Union/ESA/Copernicus",
@@ -1067,7 +1067,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_O3_TCL",
-        "end_date": "2026-11-16",
+        "end_date": "2026-11-18",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_O3_TCL",
         "provider": "European Union/ESA/Copernicus",
@@ -1080,7 +1080,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_SO2",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "COPERNICUS/S5P/OFFL/L3_SO2",
         "provider": "European Union/ESA/Copernicus",
@@ -1379,7 +1379,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_CAMS_NRT",
-        "end_date": "2026-12-06",
+        "end_date": "2026-12-07",
         "endyear": "2026",
         "id": "ECMWF/CAMS/NRT",
         "provider": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
@@ -1405,7 +1405,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_HOURLY",
-        "end_date": "2026-11-26",
+        "end_date": "2026-11-27",
         "endyear": "2026",
         "id": "ECMWF/ERA5/HOURLY",
         "provider": "Copernicus Climate Change Service (C3S)",
@@ -1418,7 +1418,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_HOURLY_PRESSURE_LEVELS",
-        "end_date": "2026-11-25",
+        "end_date": "2026-11-27",
         "endyear": "2026",
         "id": "ECMWF/ERA5/HOURLY_PRESSURE_LEVELS",
         "provider": "Copernicus Climate Change Service (C3S)",
@@ -1431,7 +1431,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-25",
         "endyear": "2026",
         "id": "ECMWF/ERA5_LAND/DAILY_AGGR",
         "provider": "Daily Aggregates: Google and Copernicus Climate Data Store",
@@ -1444,7 +1444,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_HOURLY",
-        "end_date": "2026-11-26",
+        "end_date": "2026-11-27",
         "endyear": "2026",
         "id": "ECMWF/ERA5_LAND/HOURLY",
         "provider": "Copernicus Climate Data Store",
@@ -1483,7 +1483,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_STATIC",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "ECMWF/ERA5_LAND/STATIC",
         "provider": "Copernicus Climate Data Store",
@@ -1509,7 +1509,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_NRT_FORECAST_IFS_OPER",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "ECMWF/NRT_FORECAST/IFS/OPER",
         "provider": "ECMWF",
@@ -1522,7 +1522,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_NRT_FORECAST_IFS_SCWV",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "ECMWF/NRT_FORECAST/IFS/SCWV",
         "provider": "ECMWF",
@@ -1535,7 +1535,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_NRT_FORECAST_IFS_WAVE",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "ECMWF/NRT_FORECAST/IFS/WAVE",
         "provider": "ECMWF",
@@ -2068,7 +2068,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/FAO_WAPOR_3_L1_AETI_D",
-        "end_date": "2026-11-11",
+        "end_date": "2026-11-21",
         "endyear": "2026",
         "id": "FAO/WAPOR/3/L1_AETI_D",
         "provider": "FAO UN",
@@ -2120,7 +2120,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/FAO_WAPOR_3_L1_RET_E",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "FAO/WAPOR/3/L1_RET_E",
         "provider": "FAO UN",
@@ -2133,7 +2133,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/FAO_WAPOR_3_L1_T_D",
-        "end_date": "2026-11-11",
+        "end_date": "2026-11-21",
         "endyear": "2026",
         "id": "FAO/WAPOR/3/L1_T_D",
         "provider": "FAO UN",
@@ -2146,7 +2146,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/FIRMS",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "FIRMS",
         "provider": "NASA / LANCE / EOSDIS",
@@ -2315,7 +2315,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_CLOUD_SCORE_PLUS_V1_S2_HARMONIZED",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED",
         "provider": "Google Earth Engine",
@@ -2328,7 +2328,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "GOOGLE/DYNAMICWORLD/V1",
         "provider": "World Resources Institute",
@@ -2588,7 +2588,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_GRIDMET",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "IDAHO_EPSCOR/GRIDMET",
         "provider": "University of California Merced",
@@ -3108,7 +3108,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GCOM-C_L3_LAND_LAI_V3",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "JAXA/GCOM-C/L3/LAND/LAI/V3",
         "provider": "Global Change Observation Mission (GCOM)",
@@ -3147,7 +3147,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GCOM-C_L3_LAND_LST_V3",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "JAXA/GCOM-C/L3/LAND/LST/V3",
         "provider": "Global Change Observation Mission (GCOM)",
@@ -3186,7 +3186,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GCOM-C_L3_OCEAN_CHLA_V3",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "JAXA/GCOM-C/L3/OCEAN/CHLA/V3",
         "provider": "Global Change Observation Mission (GCOM)",
@@ -3225,7 +3225,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GCOM-C_L3_OCEAN_SST_V3",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "JAXA/GCOM-C/L3/OCEAN/SST/V3",
         "provider": "Global Change Observation Mission (GCOM)",
@@ -3238,7 +3238,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v6_operational",
-        "end_date": "2026-11-27",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "JAXA/GPM_L3/GSMaP/v6/operational",
         "provider": "JAXA Earth Observation Research Center",
@@ -3277,7 +3277,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v8_operational",
-        "end_date": "2026-11-27",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "JAXA/GPM_L3/GSMaP/v8/operational",
         "provider": "JAXA Earth Observation Research Center",
@@ -3290,7 +3290,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v9_operational",
-        "end_date": "2026-11-27",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "JAXA/GPM_L3/GSMaP/v9/operational",
         "provider": "JAXA Earth Observation Research Center",
@@ -3797,7 +3797,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY",
         "provider": "Google",
@@ -3810,7 +3810,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY_BAI",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY_BAI",
         "provider": "Google",
@@ -3823,7 +3823,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY_EVI",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY_EVI",
         "provider": "Google",
@@ -3836,7 +3836,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY_NBR",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY_NBR",
         "provider": "Google",
@@ -3849,7 +3849,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY_NDVI",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY_NDVI",
         "provider": "Google",
@@ -3862,7 +3862,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_COMPOSITES_C02_T1_L2_8DAY_NDWI",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "LANDSAT/COMPOSITES/C02/T1_L2_8DAY_NDWI",
         "provider": "Google",
@@ -4109,7 +4109,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2",
-        "end_date": "2026-11-21",
+        "end_date": "2026-11-24",
         "endyear": "2026",
         "id": "LANDSAT/LC08/C02/T1_L2",
         "provider": "USGS",
@@ -4122,7 +4122,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_RT",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC08/C02/T1_RT",
         "provider": "USGS",
@@ -4135,7 +4135,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_RT_TOA",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC08/C02/T1_RT_TOA",
         "provider": "USGS/Google",
@@ -4174,7 +4174,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T2_L2",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-24",
         "endyear": "2026",
         "id": "LANDSAT/LC08/C02/T2_L2",
         "provider": "USGS",
@@ -4200,7 +4200,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T1",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T1",
         "provider": "USGS",
@@ -4213,7 +4213,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T1_L2",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T1_L2",
         "provider": "USGS",
@@ -4226,7 +4226,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T1_TOA",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T1_TOA",
         "provider": "USGS/Google",
@@ -4239,7 +4239,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T2",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T2",
         "provider": "USGS",
@@ -4252,7 +4252,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T2_L2",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T2_L2",
         "provider": "USGS",
@@ -4265,7 +4265,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T2_TOA",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "LANDSAT/LC09/C02/T2_TOA",
         "provider": "USGS/Google",
@@ -4680,32 +4680,6 @@
         "type": "image_collection"
     },
     {
-        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002",
-        "end_date": "2024-11-29",
-        "endyear": "2024",
-        "id": "LARSE/GEDI/GEDI02_A_002",
-        "provider": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
-        "start_date": "2019-03-25",
-        "startyear": "2019",
-        "tags": "elevation, forest-biomass, gedi, larse, nasa, tree-cover, usgs",
-        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_A_002_sample.png",
-        "title": "GEDI L2A Vector Canopy Top Height (Version 2)",
-        "type": "folder"
-    },
-    {
-        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002_INDEX",
-        "end_date": "2024-11-29",
-        "endyear": "2024",
-        "id": "LARSE/GEDI/GEDI02_A_002_INDEX",
-        "provider": "Indexing: Google and USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
-        "start_date": "2019-03-25",
-        "startyear": "2019",
-        "tags": "elevation, forest-biomass, gedi, larse, nasa, table, tree-cover, usgs",
-        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_A_002_INDEX_sample.png",
-        "title": "GEDI L2A table index",
-        "type": "table"
-    },
-    {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002_MONTHLY",
         "end_date": "2025-07-01",
         "endyear": "2025",
@@ -4742,32 +4716,6 @@
         "tags": "elevation, forest-biomass, gedi, larse, nasa, table, tree-cover, usgs",
         "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_A_003_INDEX_sample.png",
         "title": "GEDI L2A Table Index (Version 3)",
-        "type": "table"
-    },
-    {
-        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_002",
-        "end_date": "2024-11-29",
-        "endyear": "2024",
-        "id": "LARSE/GEDI/GEDI02_B_002",
-        "provider": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
-        "start_date": "2019-03-25",
-        "startyear": "2019",
-        "tags": "elevation, forest-biomass, gedi, larse, nasa, tree-cover, usgs",
-        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_B_002_sample.png",
-        "title": "GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2)",
-        "type": "folder"
-    },
-    {
-        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_002_INDEX",
-        "end_date": "2024-11-29",
-        "endyear": "2024",
-        "id": "LARSE/GEDI/GEDI02_B_002_INDEX",
-        "provider": "Indexing: Google and USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
-        "start_date": "2019-03-25",
-        "startyear": "2019",
-        "tags": "elevation, forest-biomass, gedi, larse, nasa, table, tree-cover, usgs",
-        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_B_002_INDEX_sample.png",
-        "title": "GEDI L2B table index",
         "type": "table"
     },
     {
@@ -5097,7 +5045,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD15A3H",
-        "end_date": "2026-11-21",
+        "end_date": "2026-11-25",
         "endyear": "2026",
         "id": "MODIS/061/MCD15A3H",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5110,7 +5058,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A1_GRANULES",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-28",
         "endyear": "2026",
         "id": "MODIS/061/MCD19A1_GRANULES",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5123,7 +5071,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A2_GRANULES",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-28",
         "endyear": "2026",
         "id": "MODIS/061/MCD19A2_GRANULES",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5136,7 +5084,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43A1",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-23",
         "endyear": "2026",
         "id": "MODIS/061/MCD43A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5149,7 +5097,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43A2",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-23",
         "endyear": "2026",
         "id": "MODIS/061/MCD43A2",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5162,7 +5110,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43A3",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-23",
         "endyear": "2026",
         "id": "MODIS/061/MCD43A3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5175,7 +5123,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43A4",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-23",
         "endyear": "2026",
         "id": "MODIS/061/MCD43A4",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5188,7 +5136,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43C3",
-        "end_date": "2026-11-15",
+        "end_date": "2026-11-23",
         "endyear": "2026",
         "id": "MODIS/061/MCD43C3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5240,7 +5188,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD09CMG",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD09CMG",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5253,7 +5201,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD09GA",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD09GA",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5266,7 +5214,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD09GQ",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD09GQ",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5292,7 +5240,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD10A1",
-        "end_date": "2026-11-29",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD10A1",
         "provider": "NASA NSIDC DAAC at CIRES",
@@ -5318,7 +5266,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD11A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5513,7 +5461,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21A1D",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD21A1D",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5526,7 +5474,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21A1N",
-        "end_date": "2026-11-25",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD21A1N",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5539,7 +5487,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21C1",
-        "end_date": "2026-11-26",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MOD21C1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5565,7 +5513,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD21C3",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "MODIS/061/MOD21C3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5617,7 +5565,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD09CMG",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD09CMG",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5630,7 +5578,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD09GA",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD09GA",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5643,7 +5591,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD09GQ",
-        "end_date": "2026-11-24",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "MODIS/061/MYD09GQ",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5669,7 +5617,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD10A1",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD10A1",
         "provider": "NASA NSIDC DAAC at CIRES",
@@ -5682,7 +5630,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD11A1",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD11A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5851,7 +5799,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21A1D",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD21A1D",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5864,7 +5812,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21A1N",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD21A1N",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5877,7 +5825,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21C1",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD21C1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5903,7 +5851,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21C3",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "MODIS/061/MYD21C3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5916,7 +5864,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_062_MCD18A1",
-        "end_date": "2026-10-12",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "MODIS/062/MCD18A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -5929,7 +5877,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_062_MCD18C2",
-        "end_date": "2026-10-12",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "MODIS/062/MCD18C2",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -6176,7 +6124,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_ECOSTRESS_L2T_LSTE_V2",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/ECOSTRESS/L2T_LSTE/V2",
         "provider": "Land Processes Distributed Active Archive Center",
@@ -6332,7 +6280,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v2_ana_htf",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/GEOS-CF/v2/ana/htf",
         "provider": "NASA / GMAO",
@@ -6345,7 +6293,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v2_ana_tavg1hr",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/GEOS-CF/v2/ana/tavg1hr",
         "provider": "NASA / GMAO",
@@ -6358,7 +6306,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v2_fcst_htf",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/GEOS-CF/v2/fcst/htf",
         "provider": "NASA / GMAO",
@@ -6371,7 +6319,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v2_fcst_tavg1hr",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/GEOS-CF/v2/fcst/tavg1hr",
         "provider": "NASA / GMAO",
@@ -6462,7 +6410,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NASA/GPM_L3/IMERG_V07",
         "provider": "NASA GES DISC at NASA Goddard Space Flight Center",
@@ -6618,7 +6566,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_HLS_HLSL30_v002",
-        "end_date": "2026-11-26",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/HLS/HLSL30/v002",
         "provider": "NASA LP DAAC",
@@ -6631,7 +6579,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_HLS_HLSS30_v002",
-        "end_date": "2026-11-26",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/HLS/HLSS30/v002",
         "provider": "NASA LP DAAC",
@@ -6657,7 +6605,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_LANCE_NOAA20_VIIRS_C2",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NASA/LANCE/NOAA20_VIIRS/C2",
         "provider": "NASA / LANCE / NOAA20_VIIRS",
@@ -6747,8 +6695,21 @@
         "type": "image_collection"
     },
     {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_NISAR_L3_SME2",
+        "end_date": "2026-10-23",
+        "endyear": "2026",
+        "id": "NASA/NISAR/L3_SME2",
+        "provider": "NASA JPL / ASF DAAC",
+        "start_date": "2025-11-03",
+        "startyear": "2025",
+        "tags": "backscatter, jpl, nasa, radar, sar, soil, soil-moisture, surface",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_NISAR_L3_SME2_sample.png",
+        "title": "NISAR L3 Soil Moisture (SME2) 200m V1",
+        "type": "image_collection"
+    },
+    {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_NLDAS_FORA0125_H002",
-        "end_date": "2026-11-27",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "NASA/NLDAS/FORA0125_H002",
         "provider": "NASA GES DISC at NASA Goddard Space Flight Center",
@@ -6852,7 +6813,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL3SMP_E_006",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/SMAP/SPL3SMP_E/006",
         "provider": "Google and NSIDC",
@@ -6865,7 +6826,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL4SMGP_008",
-        "end_date": "2026-11-28",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "NASA/SMAP/SPL4SMGP/008",
         "provider": "Google and NSIDC",
@@ -6878,7 +6839,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_CLDO4_L3_V4",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/TEMPO/CLDO4_L3_V4",
         "provider": "NASA ASDC",
@@ -6891,7 +6852,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_HCHO_L3_V4",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/TEMPO/HCHO_L3_V4",
         "provider": "NASA ASDC",
@@ -6904,7 +6865,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_HCHO_L3_V4_QA",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/TEMPO/HCHO_L3_V4_QA",
         "provider": "QA Filtered: Google and NASA ASDC",
@@ -6917,7 +6878,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_NO2_L3_V4",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NASA/TEMPO/NO2_L3_V4",
         "provider": "NASA ASDC",
@@ -6930,7 +6891,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_NO2_L3_V4_QA",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NASA/TEMPO/NO2_L3_V4_QA",
         "provider": "QA Filtered: Google and NASA ASDC",
@@ -6943,7 +6904,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_O3PROF_L3_V4",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/TEMPO/O3PROF_L3_V4",
         "provider": "NASA ASDC",
@@ -6956,7 +6917,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_TEMPO_O3_L3_V4_QA",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/TEMPO/O3_L3_V4_QA",
         "provider": "NASA ASDC",
@@ -6969,7 +6930,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_AERDB_D3_VIIRS_NOAA20",
-        "end_date": "2026-11-27",
+        "end_date": "2026-11-28",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20",
         "provider": "NASA Atmosphere SIPS / LAADS DAAC",
@@ -6995,7 +6956,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ146A2",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ146A2",
         "provider": "NASA LAADS DAAC",
@@ -7008,7 +6969,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ209GA",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ209GA",
         "provider": "NASA Land SIPS",
@@ -7021,7 +6982,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ209H1",
-        "end_date": "2026-11-09",
+        "end_date": "2026-11-17",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ209H1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7034,7 +6995,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ213A1",
-        "end_date": "2026-11-09",
+        "end_date": "2026-11-17",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ213A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7047,7 +7008,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ214A1",
-        "end_date": "2026-11-25",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ214A1",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7060,7 +7021,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ215A2H",
-        "end_date": "2026-11-09",
+        "end_date": "2026-11-17",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ215A2H",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7073,7 +7034,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1D",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ221A1D",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7086,7 +7047,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1N",
-        "end_date": "2026-11-24",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ221A1N",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7099,7 +7060,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ243IA3",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-25",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ243IA3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7112,7 +7073,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ243IA4",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-25",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ243IA4",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7125,7 +7086,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ243MA3",
-        "end_date": "2026-11-17",
+        "end_date": "2026-11-25",
         "endyear": "2026",
         "id": "NASA/VIIRS/002/VJ243MA3",
         "provider": "NASA LP DAAC at the USGS EROS Center",
@@ -7476,7 +7437,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CFSR_HARMONIZED",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/CFSR_HARMONIZED",
         "provider": "NOAA NWS National Centers for Environmental Prediction (NCEP)",
@@ -7489,7 +7450,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CFSV2_FOR6H_HARMONIZED",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/CFSV2/FOR6H_HARMONIZED",
         "provider": "NOAA NWS National Centers for Environmental Prediction (NCEP)",
@@ -7502,7 +7463,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CPC_Precipitation",
-        "end_date": "2026-11-29",
+        "end_date": "2026-12-01",
         "endyear": "2026",
         "id": "NOAA/CPC/Precipitation",
         "provider": "NOAA Physical Sciences Laboratory",
@@ -7515,7 +7476,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_CPC_Temperature",
-        "end_date": "2026-11-30",
+        "end_date": "2026-12-02",
         "endyear": "2026",
         "id": "NOAA/CPC/Temperature",
         "provider": "NOAA Physical Sciences Laboratory",
@@ -7554,7 +7515,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GFS0P25",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GFS0P25",
         "provider": "NOAA/NCEP/EMC",
@@ -7697,7 +7658,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_18_FDCC",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/18/FDCC",
         "provider": "NOAA",
@@ -7710,7 +7671,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_18_FDCF",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/18/FDCF",
         "provider": "NOAA",
@@ -7723,7 +7684,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_18_MCMIPC",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/18/MCMIPC",
         "provider": "NOAA",
@@ -7736,7 +7697,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_18_MCMIPF",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/18/MCMIPF",
         "provider": "NOAA",
@@ -7749,7 +7710,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_18_MCMIPM",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/18/MCMIPM",
         "provider": "NOAA",
@@ -7762,7 +7723,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_FDCC",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/19/FDCC",
         "provider": "NOAA",
@@ -7775,7 +7736,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_FDCF",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/19/FDCF",
         "provider": "NOAA",
@@ -7788,7 +7749,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_MCMIPC",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/19/MCMIPC",
         "provider": "NOAA",
@@ -7801,7 +7762,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_MCMIPF",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/19/MCMIPF",
         "provider": "NOAA",
@@ -7814,7 +7775,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_MCMIPM",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/GOES/19/MCMIPM",
         "provider": "NOAA",
@@ -7892,7 +7853,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NWS_RTMA",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/NWS/RTMA",
         "provider": "NOAA/NWS",
@@ -7957,7 +7918,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_AOD_EDR_V3",
-        "end_date": "2026-12-01",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "NOAA/VIIRS/AOD_EDR/V3",
         "provider": "NOAA",
@@ -8074,7 +8035,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DSWX_L3_V1_S1",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "OPERA/DSWX/L3_V1/S1",
         "provider": "NASA JPL",
@@ -8087,7 +8048,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_RTC_L2_V1_S1",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "OPERA/RTC/L2_V1/S1",
         "provider": "NASA JPL",
@@ -8113,7 +8074,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/OREGONSTATE_PRISM_ANd",
-        "end_date": "2026-11-28",
+        "end_date": "2026-11-30",
         "endyear": "2026",
         "id": "OREGONSTATE/PRISM/ANd",
         "provider": "PRISM / OREGONSTATE",
@@ -8126,7 +8087,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/OREGONSTATE_PRISM_ANm",
-        "end_date": "2026-10-01",
+        "end_date": "2026-11-01",
         "endyear": "2026",
         "id": "OREGONSTATE/PRISM/ANm",
         "provider": "PRISM / OREGONSTATE",
@@ -10777,16 +10738,16 @@
         "type": "image_collection"
     },
     {
-        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1",
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1",
         "end_date": "2025-01-01",
         "endyear": "2025",
-        "id": "projects/climate-and-sustainability/assets/gem-15_v1",
+        "id": "projects/climate-and-sustainability/assets/gem-15_v1_1",
         "provider": "Google Research",
         "start_date": "2025-01-01",
         "startyear": "2025",
         "tags": "dem, elevation, elevation-topography, google, height, ml, topography",
-        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/climate-and-sustainability/projects_climate-and-sustainability_assets_gem-15_v1_sample.png",
-        "title": "GEM-15: Near-Global Surface and Terrain Elevation Models (15m) (Experimental)",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/climate-and-sustainability/projects_climate-and-sustainability_assets_gem-15_v1_1_sample.png",
+        "title": "GEM-15 v1.1: Near-Global Surface and Terrain Elevation Models (15m) (Experimental)",
         "type": "image_collection"
     },
     {
@@ -11025,7 +10986,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_gcp-public-data-weathernext_assets_weathernext_2_0_0",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "projects/gcp-public-data-weathernext/assets/weathernext_2_0_0",
         "provider": "Google",
@@ -11038,7 +10999,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_gcp-public-data-weathernext_assets_weathernext_2_0_0_mean",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "projects/gcp-public-data-weathernext/assets/weathernext_2_0_0_mean",
         "provider": "Google",
@@ -11051,7 +11012,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_gcp-public-data-weathernext_assets_weathernext_3_0_0_0p1deg",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "projects/gcp-public-data-weathernext/assets/weathernext_3_0_0_0p1deg",
         "provider": "Google",
@@ -11064,7 +11025,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_gcp-public-data-weathernext_assets_weathernext_3_0_0_0p05deg",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-03",
         "endyear": "2026",
         "id": "projects/gcp-public-data-weathernext/assets/weathernext_3_0_0_0p05deg",
         "provider": "Google",
@@ -11177,6 +11138,97 @@
         "tags": "climate, geophysical, gpm, precipitation, weather",
         "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-precipitation-nowcast/projects_global-precipitation-nowcast_assets_global_estimation_sample.png",
         "title": "Oya: 5km Quasi-Global Precipitation Estimates",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_coastal_intertidal_frequency_v1",
+        "end_date": "2026-01-01",
+        "endyear": "2026",
+        "id": "projects/global-wetland-watch/assets/coastal/intertidal_frequency/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2017-01-01",
+        "startyear": "2017",
+        "tags": "blue-carbon, coastal, copernicus, intertidal, oceans, sentinel, surface-ground-water, water",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_coastal_intertidal_frequency_v1_sample.png",
+        "title": "Global Wetland Watch Coastal Inundation Frequency v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_coastal_tidal_composites_v1",
+        "end_date": "2026-01-01",
+        "endyear": "2026",
+        "id": "projects/global-wetland-watch/assets/coastal/tidal_composites/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2017-01-01",
+        "startyear": "2017",
+        "tags": "blue-carbon, coastal, copernicus, intertidal, msi, oceans, reflectance, satellite-imagery, sentinel",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_coastal_tidal_composites_v1_sample.png",
+        "title": "Global Wetland Watch Sentinel-2 High- and Low-Tide Coastal Composites v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1",
+        "end_date": "2024-04-01",
+        "endyear": "2024",
+        "id": "projects/global-wetland-watch/assets/features/ccdc/palsar2/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2015-01-01",
+        "startyear": "2015",
+        "tags": "alos2, change-detection, jaxa, palsar2, sar, satellite-imagery",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1_sample.png",
+        "title": "Global Wetland Watch ALOS-2 PALSAR-2 ScanSAR CCDC Segments (2015-2024) v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_hand_v1",
+        "end_date": "2015-01-31",
+        "endyear": "2015",
+        "id": "projects/global-wetland-watch/assets/features/hand/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2010-12-01",
+        "startyear": "2010",
+        "tags": "dem, drainage, elevation, elevation-topography, hydrology, surface-ground-water, topography",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_features_hand_v1_sample.png",
+        "title": "Global Wetland Watch Height Above Nearest Drainage (HAND) v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_water_frequency_v1",
+        "end_date": "2026-01-01",
+        "endyear": "2026",
+        "id": "projects/global-wetland-watch/assets/features/water/frequency/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2017-01-01",
+        "startyear": "2017",
+        "tags": "copernicus, global, hydrology, sentinel, surface-ground-water, water",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_features_water_frequency_v1_sample.png",
+        "title": "Global Wetland Watch Surface Water Frequency v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_results_annual_v1",
+        "end_date": "2026-01-01",
+        "endyear": "2026",
+        "id": "projects/global-wetland-watch/assets/results/annual/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2017-01-01",
+        "startyear": "2017",
+        "tags": "classification, ecosystems, global, landcover, surface-ground-water, water, wetland",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_results_annual_v1_sample.png",
+        "title": "Global Wetland Watch Annual Wetland Typology v1",
+        "type": "image_collection"
+    },
+    {
+        "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_results_multiannual_v1",
+        "end_date": "2026-01-01",
+        "endyear": "2026",
+        "id": "projects/global-wetland-watch/assets/results/multiannual/v1",
+        "provider": "Global Wetland Watch",
+        "start_date": "2017-01-01",
+        "startyear": "2017",
+        "tags": "classification, ecosystems, global, landcover, surface-ground-water, water, wetland",
+        "thumbnail_url": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_results_multiannual_v1_sample.png",
+        "title": "Global Wetland Watch Multiannual Wetland Typology v1",
         "type": "image_collection"
     },
     {
@@ -11779,7 +11831,7 @@
     },
     {
         "asset_url": "https://developers.google.com/earth-engine/datasets/catalog/overture-maps_places_place",
-        "end_date": "2026-12-02",
+        "end_date": "2026-12-04",
         "endyear": "2026",
         "id": "overture-maps/places_place",
         "provider": "Overture Maps Foundation",
